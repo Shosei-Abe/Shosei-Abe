@@ -1,7 +1,7 @@
 # <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> Hi, I'm Shosei Abe
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=AI+Engineer+%7C+ML+Researcher;Building+the+Future+of+AI;LLM+Agents+%7C+Smart+Cities;4%2B+Years+Experience" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Software+Engineer+%40+SAP+Japan;Building+the+Future+of+AI;LLM+Agents+%7C+Smart+Cities;4%2B+Years+Experience" alt="Typing SVG" />
 </p>
 
 🚀 **Turning AI research into production-ready solutions.**
@@ -10,11 +10,12 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 **BSc Computer Science** @ *Eszterházy Károly Catholic University* (Stipendium Hungaricum Scholar) – Expected 06/2026
-- 🏆 **Winner** of ElevenLabs Hackathon Budapest 2026
-- 🛠️ *Thesis*: **Designing a Self-Improving Research Agent: A Practical Step Towards AGI with Formal Verification**
-- 🔭 Currently building **[UrbanSpace Optimizer](https://github.com/Shosei-Abe/Urban_Space_Optimizer_Spacio)** – AI-powered curbside space management SaaS
-- 💼 **Data Engineering Intern** @ Refonte Learning (Dec 2024 - Jun 2025)
+- 💼 **Software Engineer** @ SAP Japan, SAP BTP Team (Oct 2026 - Present)
+- 🎓 **BSc Computer Science**, *Eszterházy Károly Catholic University* (Stipendium Hungaricum Scholar) – Graduated 06/2026, GPA 4.60/5.00
+- 🏆 **1st Place**, Budapest Local Event, ElevenLabs Worldwide Hackathon 2026
+- 🛠️ *Undergraduate research (2025–2026)*: **Designing a Self-Improving Research Agent: A Practical Step Towards AGI with Formal Verification** – 90 experimental runs, Z3 + Lean 4
+- 🌱 Developed **[UrbanSpace Optimizer](https://github.com/Shosei-Abe/Urban_Space_Optimizer_Spacio)** prototype (Dec 2024 - Aug 2025) through the Hungarian Startup University Program
+- 🗄️ Previously **Data Engineering Intern** @ Refonte Learning (Dec 2024 - Jun 2025)
 - 💡 Interests: **LLM agents · RAG systems · Sound AI · Smart-city IoT · Formal methods · AI Safety**
 
 ---
@@ -59,11 +60,11 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| **[Friction](https://github.com/Shosei-Abe/Friction_agents)** | 🏆 **ElevenLabs Hackathon Budapest Winner** – Conversational AI agent reducing impulse purchases by 73% (n=150) | React Native · Node.js · LangChain · Pinecone · ElevenLabs Voice API · GPT-4 |
+| **[Friction](https://github.com/Shosei-Abe/Friction_agents)** | 🏆 **1st Place, Budapest Local Event, ElevenLabs Worldwide Hackathon 2026** – Voice-enabled conversational AI assistant for more deliberate purchasing decisions | React Native · Node.js · LangChain · Pinecone · ElevenLabs Voice API · GPT-4 |
 | **[IntelliScholar](https://github.com/Shosei-Abe/intellischolar)** | Chat with your research papers using RAG | LangChain · Streamlit · Pinecone |
-| **[UrbanSpace Optimizer](https://github.com/Shosei-Abe/Urban_Space_Optimizer_Spacio)** | Real-time curbside optimization with IoT sensors & AI analytics | React · MapboxGL · Supabase · IoT |
+| **[UrbanSpace Optimizer](https://github.com/Shosei-Abe/Urban_Space_Optimizer_Spacio)** | Application prototype for urban curbside management and space optimization (Dec 2024 - Aug 2025) | Python · TensorFlow · IoT · React · Node.js · PostgreSQL |
 | **[Wizard's Duel](https://github.com/Shosei-Abe/Wizard-s-Duel)** | Multiplayer strategy card game with AI opponents | React · WebSocket · Game AI |
-| **[AGI Research Agent](https://github.com/Shosei-Abe/Designing-a-Self-Improving-Research-Agent-A-Practical-Step-Towards-AGI-with-Formal-Verification)** | Bachelor's thesis: Self-improving LLM agent with formal verification (Z3, Coq) | LangGraph · Python · Z3 · Formal Methods |
+| **[AGI Research Agent](https://github.com/Shosei-Abe/self-improving-research-agent)** | Self-improving research agent with formal verification (Z3, Lean 4); 90 experimental runs, 13/13 proof obligations discharged | Python · LangGraph · LangChain · Claude API · Z3 · Lean 4 · FastAPI · React |
 | **[TodoApp](https://github.com/Shosei-Abe/TodoApp)** | Clean architecture API + CI/CD demo | Express · MySQL · GitHub Actions |
 
 > ⬇️ Check **Pinned repositories** for more code & live demos.
@@ -74,27 +75,27 @@
 
 - 🏅 **Awards & Recognition:**
   - 🥇 1st Place, ElevenLabs Hackathon, Budapest 2026
-  - 🥈 Winner, Builders Weekend Hackathon, Tokyo (Kraken Technologies) 2023
+  - 🏆 Winner, Builders Weekend Hackathon, Tokyo (Kraken Technologies) 2023
   - 🎯 Finalist, OVAL (East Asia's largest business contest) 2023
   - 🎯 Finalist, GEIL (Japan's largest policy-making contest) 2023
   - 6️⃣ 6th Place, Junction X Budapest (Hungary's largest hackathon) 2023
 
 ---
 
-## 📝 Publications
+## 📝 Research Manuscript
 
-**Abe, S. (2025)**  
-*"Explainable Artificial Intelligence in Autonomous Systems: Navigating Transparency and Safety in Critical Decision Environments."*  
-[Under Review/Preprint available on request]
+**Explainable AI for Safety-Critical Autonomous Systems (Jan 2025)**  
+*"Explainable Artificial Intelligence in Autonomous Systems: A Critical Analysis of Transparency Challenges and Methodological Approaches."*  
+Independent Research Manuscript (Unpublished)
 
 ---
 
 ## 🌍 Languages
 
 - 🇯🇵 **Japanese** (Native)
-- 🇬🇧 **English** (C1 – Advanced, CEFR)
-- 🇩🇪 **German** (B1 – Intermediate, CEFR)
-- 🇭🇺 **Hungarian** (A2 – Elementary, CEFR)
+- 🇬🇧 **English** (B2 — EF SET Certified)
+- 🇩🇪 **German** (Basic)
+- 🇭🇺 **Hungarian** (Basic)
 
 ---
 
